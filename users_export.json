@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@admin.ru",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_superuser": true,
+    "is_active": true,
+    "date_joined": "2025-08-06T16:36:53.748707+00:00",
+    "last_login": "2025-08-06T16:37:14.069712+00:00"
+  },
+  {
+    "id": 5,
+    "username": "dim4576",
+    "email": "dim4576@mail.ru",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_superuser": false,
+    "is_active": true,
+    "date_joined": "2025-08-07T21:10:29.762820+00:00",
+    "last_login": null
+  },
+  {
+    "id": 6,
+    "username": "kusok",
+    "email": "dim457676@gmail.com",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_superuser": false,
+    "is_active": true,
+    "date_joined": "2025-08-07T22:21:38.786026+00:00",
+    "last_login": null
+  },
+  {
+    "id": 7,
+    "username": "musora",
+    "email": "blya@pidorasi.konchenie",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_superuser": false,
+    "is_active": true,
+    "date_joined": "2025-08-07T23:41:14.078603+00:00",
+    "last_login": null
+  }
+]
